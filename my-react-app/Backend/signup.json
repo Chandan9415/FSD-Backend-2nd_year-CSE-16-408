@@ -1,0 +1,23 @@
+[
+  {
+    "id": "101",
+    "name": "Chandan",
+    "email": "c33961630@gmail.com",
+    "mobileNumber": "9415703698",
+    "password": "12345"
+  },
+  {
+    "id": "102",
+    "name": "Aviral",
+    "email": "av3283@gmail.com",
+    "mobileNumber": "7051252597",
+    "password": "941570"
+  },
+  {
+    "id": "103",
+    "name": "Aman",
+    "email": "c3287289@gmail.com",
+    "mobileNumber": "9838363747",
+    "password": "123456"
+  }
+]
