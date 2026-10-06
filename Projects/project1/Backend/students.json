@@ -1,0 +1,26 @@
+[
+  {
+    "id": 101,
+    "name": "Chandan",
+    "email": "c33961630@gmail.com",
+    "branch": "CSE",
+    "semester": 3,
+    "mobile": "9838363747"
+  },
+  {
+    "id": 102,
+    "name": "Aviral",
+    "email": "avi1234@gmail.com",
+    "branch": "CSE",
+    "semester": 3,
+    "mobile": "7051253459"
+  },
+  {
+    "id": 103,
+    "name": "Aman",
+    "email": "ama3456@gmail.com",
+    "branch": "ECE",
+    "semester": 4,
+    "mobile": "9918707215"
+  }
+]
